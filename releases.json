@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "game": "adventure",
+  "latest_local_version": "0.430",
+  "latest_published_version": null,
+  "releases": [
+    {
+      "version": "0.418",
+      "tag": "adventure-v0.418",
+      "notes": "Original Adventure build",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.418.html",
+        "bytes": 97186067,
+        "sha256": "b38745aa8f9139e4ad1492bed9c18c3dd12084d57d6823899b76c400e2512745"
+      }
+    },
+    {
+      "version": "0.421",
+      "tag": "adventure-v0.421",
+      "notes": "Inventory art and pickup text",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.421.html",
+        "bytes": 103742090,
+        "sha256": "9728b7502fa20ff15d6c26765968aa51e8a5b6aa43476e9ae88ce0c348bb2231"
+      }
+    },
+    {
+      "version": "0.422",
+      "tag": "adventure-v0.422",
+      "notes": "Health and incoming damage",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.422.html",
+        "bytes": 103742201,
+        "sha256": "299e0baf1858b914a236f08f32f593a3dc26ac14a28570b52e92766f0bff59a6"
+      }
+    },
+    {
+      "version": "0.423",
+      "tag": "adventure-v0.423",
+      "notes": "Save slots",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.423.html",
+        "bytes": 103750368,
+        "sha256": "9b96d776e048a5be98064b42572774b14d11b3a97a3338053661a3bc5c779978"
+      }
+    },
+    {
+      "version": "0.424",
+      "tag": "adventure-v0.424",
+      "notes": "Incoming damage increase",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.424.html",
+        "bytes": 103750369,
+        "sha256": "8f980a0a7f5ba4e368b44b2c12be5e64dc99cd50c487d6e3ffea789c7b83d886"
+      }
+    },
+    {
+      "version": "0.425",
+      "tag": "adventure-v0.425",
+      "notes": "Jump button and run momentum",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.425.html",
+        "bytes": 103751048,
+        "sha256": "31fbe1fa687d001a5644af502816a8c9daa97235d06e4666c33119273ba57d8b"
+      }
+    },
+    {
+      "version": "0.426",
+      "tag": "adventure-v0.426",
+      "notes": "Controller running and layout",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.426.html",
+        "bytes": 103752487,
+        "sha256": "75d05d217b52dc6e91d351295146a9f72e063db6adcb1d6a183e241292f1d43f"
+      }
+    },
+    {
+      "version": "0.427",
+      "tag": "adventure-v0.427",
+      "notes": "Remappable controls; Focus removed",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.427.html",
+        "bytes": 103758364,
+        "sha256": "85cef358b32e7e5e1943143da6ed65dd41acfede0cb3c4b3836a1d84616fb40f"
+      }
+    },
+    {
+      "version": "0.428",
+      "tag": "adventure-v0.428",
+      "notes": "Five room archetypes",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.428.html",
+        "bytes": 103763939,
+        "sha256": "7690eaf4b532834d71a0200e8cae4fa8b978ecd28b3f363b96ffb808c89b7971"
+      }
+    },
+    {
+      "version": "0.429",
+      "tag": "adventure-v0.429",
+      "notes": "Monster projectile atlas",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.429.html",
+        "bytes": 103767987,
+        "sha256": "b3767c2cee6b021684a9a9c0ba27621ab1a94b34123d491fd3fe3947c225baa2"
+      }
+    },
+    {
+      "version": "0.430",
+      "tag": "adventure-v0.430",
+      "notes": "Touch editor and camera zoom",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-adventure-v0.430.html",
+        "bytes": 103782437,
+        "sha256": "d0886c0861ea5446e06a95be04717d059b4b5080c3c67f7d48ba19f368edf6d6"
+      }
+    }
+  ],
+  "missing": [
+    "0.419",
+    "0.420"
+  ],
+  "deployment": {
+    "cloudflare": "not configured",
+    "play_url": null
+  }
+}
